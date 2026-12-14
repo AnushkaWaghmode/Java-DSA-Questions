@@ -1,0 +1,33 @@
+# Pattern 06: In-place / Reverse Linked List
+
+**Language:** Java
+
+**Platform:** LeetCode
+
+**Total Questions:** 10
+
+## Concepts
+
+- Reversing a linked list iteratively
+- Reversing a linked list recursively
+- In-place pointer manipulation
+- Previous, current, and next pointers
+- Reversing a sublist
+- Reversing nodes in groups
+- Swapping linked list nodes
+- Reconnecting linked list sections
+- Handling head and tail pointers
+- Optimizing space complexity
+
+## Progress
+
+- [ ] Q1 - Reverse Linked List (LeetCode 206)
+- [ ] Q2 - Reverse Linked List II (LeetCode 92)
+- [ ] Q3 - Swap Nodes in Pairs (LeetCode 24)
+- [ ] Q4 - Reverse Nodes in k-Group (LeetCode 25)
+- [ ] Q5 - Rotate List (LeetCode 61)
+- [ ] Q6 - Reorder List (LeetCode 143)
+- [ ] Q7 - Palindrome Linked List (LeetCode 234)
+- [ ] Q8 - Swapping Nodes in a Linked List (LeetCode 1721)
+- [ ] Q9 - Maximum Twin Sum of a Linked List (LeetCode 2130)
+- [ ] Q10 - Reverse Nodes in Even Length Groups (LeetCode 2074)
