@@ -9,9 +9,9 @@ My Java DSA journey – 180 LeetCode problems across 18 patterns.
 | 01 | Two Pointers | 10 | Completed|
 | 02 | Sliding Window | 10 | Completed|
 | 03 | Fast and Slow Pointers | 10 |Completed|
-| 04 | Merge Intervals | 10 | In Progress |
-| 05 | Cyclic Sort | 10 | Upcoming |
-| 06 | In-place / Reverse Linked List | 10 | Upcoming |
+| 04 | Merge Intervals | 10 |Completed |
+| 05 | Cyclic Sort | 10 |Completed |
+| 06 | In-place / Reverse Linked List | 10 | Inprogress |
 | 07 | Monotonic Stack | 10 | Upcoming |
 | 08 | Monotonic Queue / Deque | 10 | Upcoming |
 | 09 | Binary Search | 10 | Upcoming |
