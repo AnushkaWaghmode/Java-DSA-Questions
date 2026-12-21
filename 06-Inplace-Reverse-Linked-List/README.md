@@ -21,13 +21,13 @@
 
 ## Progress
 
-- [ ] Q1 - Reverse Linked List (LeetCode 206)
-- [ ] Q2 - Reverse Linked List II (LeetCode 92)
-- [ ] Q3 - Swap Nodes in Pairs (LeetCode 24)
-- [ ] Q4 - Reverse Nodes in k-Group (LeetCode 25)
-- [ ] Q5 - Rotate List (LeetCode 61)
-- [ ] Q6 - Reorder List (LeetCode 143)
-- [ ] Q7 - Palindrome Linked List (LeetCode 234)
-- [ ] Q8 - Swapping Nodes in a Linked List (LeetCode 1721)
-- [ ] Q9 - Maximum Twin Sum of a Linked List (LeetCode 2130)
-- [ ] Q10 - Reverse Nodes in Even Length Groups (LeetCode 2074)
+- [x] Q1 - Reverse Linked List (LeetCode 206)
+- [x] Q2 - Reverse Linked List II (LeetCode 92)
+- [x] Q3 - Swap Nodes in Pairs (LeetCode 24)
+- [x] Q4 - Reverse Nodes in k-Group (LeetCode 25)
+- [x] Q5 - Rotate List (LeetCode 61)
+- [x] Q6 - Reorder List (LeetCode 143)
+- [x] Q7 - Palindrome Linked List (LeetCode 234)
+- [x] Q8 - Swapping Nodes in a Linked List (LeetCode 1721)
+- [x] Q9 - Maximum Twin Sum of a Linked List (LeetCode 2130)
+- [x] Q10 - Reverse Nodes in Even Length Groups (LeetCode 2074)
